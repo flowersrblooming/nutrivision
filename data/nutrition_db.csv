@@ -1,0 +1,101 @@
+food,calories,protein_g,carbs_g,fat_g,fiber_g,default_serving_g,category,is_veg,cuisine,is_vegan,allergens
+pizza,266,11.0,33.0,10.0,2.3,200,Fast Food,True,Italian,False,dairy|gluten
+burger,295,17.0,24.0,14.0,1.3,220,Fast Food,False,American,False,gluten|dairy
+caesar_salad,190,8.0,10.0,13.5,2.0,200,Salad & Sides,False,American,False,dairy|egg|fish
+french_fries,312,3.4,41.0,15.0,3.8,150,Fast Food,True,American,True,none
+fried_rice,163,4.2,24.0,5.5,1.2,250,Rice & Grains,True,Asian,True,soy
+grilled_salmon,208,20.0,0.0,13.0,0.0,180,Seafood & Protein,False,Continental,False,fish
+ice_cream,207,3.5,24.0,11.0,0.7,100,Sweets & Desserts,True,Western,False,dairy
+omelette,154,11.0,1.1,12.0,0.0,150,Bread & Breakfast,False,Continental,False,egg
+pancakes,227,6.0,28.0,10.0,1.2,150,Bread & Breakfast,True,American,False,gluten|dairy|egg
+pasta,158,5.8,31.0,1.0,1.8,250,Main Course,True,Italian,True,gluten
+ramen,138,5.0,18.0,5.0,1.2,400,Main Course,False,Japanese,False,gluten|egg|soy
+steak,271,26.0,0.0,18.0,0.0,200,Seafood & Protein,False,Western,False,none
+sushi,145,6.0,26.0,1.5,0.8,200,Seafood & Protein,False,Japanese,False,fish|soy
+tacos,226,9.5,20.0,12.0,2.5,180,Fast Food,False,Mexican,False,dairy
+waffles,291,7.9,33.0,14.0,1.7,140,Bread & Breakfast,True,American,False,gluten|dairy|egg
+apple_pie,237,1.9,34.0,11.0,1.6,125,Sweets & Desserts,True,American,False,gluten|dairy
+cheesecake,321,5.5,25.5,22.5,0.4,120,Sweets & Desserts,True,Western,False,dairy|gluten|egg
+chocolate_cake,371,5.0,50.0,16.5,2.5,110,Sweets & Desserts,True,Western,False,gluten|dairy|egg
+donuts,452,4.9,51.0,25.0,1.7,75,Sweets & Desserts,True,American,False,gluten|dairy|egg
+garlic_bread,350,8.4,42.0,16.0,2.0,80,Bread & Breakfast,True,Italian,False,gluten|dairy
+grilled_cheese_sandwich,366,12.0,29.0,22.0,1.8,140,Fast Food,True,American,False,gluten|dairy
+hot_dog,290,10.5,18.0,19.0,0.8,120,Fast Food,False,American,False,gluten
+lasagna,135,7.5,14.0,5.5,1.3,280,Main Course,False,Italian,False,gluten|dairy
+macaroni_and_cheese,164,6.5,18.5,7.0,0.9,240,Main Course,True,American,False,gluten|dairy
+nachos,306,8.0,29.0,18.0,3.2,150,Snacks,True,Mexican,False,dairy
+butter_chicken,185,14.0,6.5,11.5,0.8,250,Main Course,False,North Indian,False,dairy|nuts
+dal_tadka,118,6.2,16.0,3.2,4.5,250,Main Course,True,North Indian,True,none
+paneer_tikka,265,15.5,5.0,20.5,1.2,180,Snacks,True,North Indian,False,dairy
+veg_biryani,155,3.8,25.0,4.5,2.1,300,Rice & Grains,True,Indian,True,nuts
+chicken_biryani,182,11.5,21.0,6.0,1.2,300,Rice & Grains,False,Indian,False,dairy
+samosa,262,4.5,31.0,13.5,2.8,100,Snacks,True,Indian Street Food,True,gluten
+masala_dosa,168,3.9,27.0,5.0,2.0,200,Bread & Breakfast,True,South Indian,True,none
+idli,146,4.6,29.0,0.8,1.5,150,Bread & Breakfast,True,South Indian,True,none
+roti,297,9.8,56.0,3.7,9.6,80,Bread & Breakfast,True,North Indian,True,gluten
+naan,310,9.0,51.0,7.5,2.4,100,Bread & Breakfast,True,North Indian,False,gluten|dairy
+palak_paneer,178,9.5,6.0,13.0,2.8,250,Main Course,True,North Indian,False,dairy
+chole_bhature,245,6.8,33.0,9.5,4.2,280,Main Course,True,North Indian,True,gluten
+rajma_chawal,132,5.4,22.0,2.2,4.0,300,Rice & Grains,True,North Indian,True,none
+poha,130,2.7,24.5,2.5,1.8,200,Bread & Breakfast,True,West Indian,True,peanuts
+upma,132,3.4,21.0,3.8,2.1,200,Bread & Breakfast,True,South Indian,True,none
+aloo_paratha,235,5.2,34.0,8.5,3.4,150,Bread & Breakfast,True,North Indian,False,gluten|dairy
+aloo_gobi,98,2.6,13.0,4.2,3.1,220,Main Course,True,North Indian,True,none
+tandoori_chicken,165,24.0,2.0,6.5,0.3,200,Seafood & Protein,False,North Indian,False,dairy
+gulab_jamun,380,4.2,58.0,15.0,0.6,80,Sweets & Desserts,True,Indian,False,dairy|gluten
+rasmalai,250,6.0,32.0,11.0,0.2,100,Sweets & Desserts,True,Indian,False,dairy|nuts
+curd_rice,115,3.4,19.0,2.8,0.6,250,Rice & Grains,True,South Indian,False,dairy
+khichdi,122,4.5,20.0,2.6,2.5,280,Rice & Grains,True,Indian,True,none
+pav_bhaji,175,4.2,24.0,6.8,3.2,280,Fast Food,True,Indian Street Food,False,gluten|dairy
+vada_pav,275,5.8,38.0,11.0,3.0,140,Snacks,True,Indian Street Food,True,gluten
+dhokla,160,5.7,26.0,3.6,1.8,150,Snacks,True,West Indian,True,none
+dal_makhani,145,5.8,14.5,7.0,3.8,250,Main Course,True,North Indian,False,dairy
+kadai_paneer,210,10.5,8.0,15.0,2.0,240,Main Course,True,North Indian,False,dairy
+shahi_paneer,228,9.8,10.5,16.5,1.5,240,Main Course,True,North Indian,False,dairy|nuts
+chana_masala,138,6.5,21.0,3.0,5.5,250,Main Course,True,North Indian,True,none
+baingan_bharta,95,2.2,10.5,4.8,3.8,220,Main Course,True,North Indian,True,none
+bhindi_masala,112,2.8,11.5,6.0,4.1,200,Main Course,True,North Indian,True,none
+matar_paneer,172,8.8,9.5,11.0,2.6,240,Main Course,True,North Indian,False,dairy
+paneer_butter_masala,238,9.2,11.0,17.5,1.6,240,Main Course,True,North Indian,False,dairy|nuts
+rogan_josh,195,16.5,4.5,12.5,0.6,240,Main Course,False,North Indian,False,none
+fish_curry,142,15.0,4.0,7.2,0.5,240,Main Course,False,South Indian,False,fish
+egg_curry,148,10.2,5.5,9.5,0.8,240,Main Course,False,Indian,False,egg
+kadhi_pakora,135,4.2,13.0,7.2,1.6,250,Main Course,True,North Indian,False,dairy
+sambar,72,3.2,11.5,1.4,3.2,250,Main Course,True,South Indian,True,none
+rasam,38,1.1,6.5,0.8,1.0,220,Salad & Sides,True,South Indian,True,none
+medu_vada,255,7.2,28.0,12.5,3.4,120,Snacks,True,South Indian,True,none
+uttapam,152,4.4,26.0,3.2,2.1,200,Bread & Breakfast,True,South Indian,True,none
+pongal,148,4.1,23.0,4.5,1.8,240,Bread & Breakfast,True,South Indian,False,dairy|nuts
+bisibele_bath,138,4.2,22.0,3.8,3.0,280,Rice & Grains,True,South Indian,False,dairy|nuts
+appam,165,3.0,33.0,2.2,1.2,150,Bread & Breakfast,True,South Indian,True,none
+puttu,175,3.5,36.0,1.8,2.4,180,Bread & Breakfast,True,South Indian,True,none
+pani_puri,180,3.2,30.0,5.2,2.5,120,Snacks,True,Indian Street Food,True,gluten
+bhel_puri,158,3.6,27.0,4.0,2.8,140,Snacks,True,Indian Street Food,True,gluten|peanuts
+dahi_puri,172,4.5,25.0,6.0,2.1,150,Snacks,True,Indian Street Food,False,dairy|gluten
+aloo_tikki,215,3.8,28.0,9.8,2.9,140,Snacks,True,Indian Street Food,True,none
+kathi_roll_veg,220,6.5,30.0,8.2,3.0,200,Fast Food,True,East Indian,False,gluten|dairy
+kathi_roll_chicken,235,14.5,24.0,9.0,1.8,200,Fast Food,False,East Indian,False,gluten|egg
+litti_chokha,210,6.2,34.0,5.5,4.8,220,Main Course,True,East Indian,True,gluten
+thepla,265,6.8,42.0,7.5,4.2,100,Bread & Breakfast,True,West Indian,False,gluten|dairy
+besan_chilla,178,8.5,22.0,6.0,4.0,150,Bread & Breakfast,True,North Indian,True,none
+moong_dal_chilla,162,9.2,21.0,4.5,4.2,150,Bread & Breakfast,True,North Indian,True,none
+sprouts_salad,95,6.8,15.0,1.0,4.5,180,Salad & Sides,True,Indian,True,none
+raita,68,3.5,5.2,3.6,0.4,150,Salad & Sides,True,Indian,False,dairy
+plain_steamed_rice,130,2.7,28.0,0.3,0.4,200,Rice & Grains,True,Asian,True,none
+jeera_rice,152,3.0,27.5,3.2,0.8,200,Rice & Grains,True,North Indian,False,dairy
+kheer,142,3.8,21.0,4.8,0.2,150,Sweets & Desserts,True,Indian,False,dairy|nuts
+gajar_halwa,245,4.0,32.0,11.5,1.8,120,Sweets & Desserts,True,North Indian,False,dairy|nuts
+jalebi,360,2.1,62.0,11.5,0.4,80,Sweets & Desserts,True,Indian,True,gluten
+hummus_pita,215,7.2,28.0,8.5,4.2,160,Snacks,True,Mediterranean,True,gluten|sesame
+falafel_wrap,225,8.0,29.0,8.5,4.8,220,Fast Food,True,Mediterranean,True,gluten|sesame
+greek_salad,112,3.8,6.5,8.2,2.0,200,Salad & Sides,True,Mediterranean,False,dairy
+shawarma_chicken,215,16.0,18.0,8.8,1.5,220,Fast Food,False,Middle Eastern,False,gluten|sesame
+pad_thai,165,6.5,24.0,5.0,1.6,280,Main Course,False,Thai,False,peanuts|egg|fish|soy
+green_curry_tofu,132,6.2,8.5,8.5,2.2,260,Main Course,True,Thai,True,soy
+hakka_noodles,158,4.2,26.0,4.2,2.0,250,Main Course,True,Indo-Chinese,True,gluten|soy
+manchurian_veg,175,4.0,22.0,7.8,2.4,220,Snacks,True,Indo-Chinese,True,gluten|soy
+chilli_paneer,225,11.5,12.0,14.5,1.5,200,Snacks,True,Indo-Chinese,False,dairy|soy
+burrito_bowl,165,8.5,22.0,4.8,4.5,320,Main Course,True,Mexican,True,none
+quesadilla,275,11.5,26.0,14.0,2.0,180,Fast Food,True,Mexican,False,gluten|dairy
+miso_soup,42,2.8,5.2,1.2,0.8,220,Salad & Sides,True,Japanese,True,soy
+bibimbap,148,7.2,21.0,3.8,2.4,320,Rice & Grains,False,Korean,False,egg|soy|sesame

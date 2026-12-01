@@ -1,0 +1,129 @@
+{
+  "pizza": [
+    {"alternative": "caesar_salad", "reason": "Significantly lower in refined carbs and calories per serving."},
+    {"alternative": "paneer_tikka", "reason": "Higher protein and lower carbohydrate load."},
+    {"alternative": "hummus_pita", "reason": "Plant-based, higher fiber, and lower saturated fat."}
+  ],
+  "burger": [
+    {"alternative": "tandoori_chicken", "reason": "High lean protein with much lower saturated fat and fewer carbs."},
+    {"alternative": "grilled_salmon", "reason": "Rich in protein and healthy omega-3 fats with fewer total calories."},
+    {"alternative": "falafel_wrap", "reason": "Plant-based protein and fiber with less saturated fat."}
+  ],
+  "french_fries": [
+    {"alternative": "dhokla", "reason": "Steamed rather than deep-fried, offering fewer calories and more protein."},
+    {"alternative": "idli", "reason": "Light, steamed, and very low in fat compared to deep-fried potatoes."}
+  ],
+  "fried_rice": [
+    {"alternative": "khichdi", "reason": "Higher fiber and protein from lentils with lower added oil."},
+    {"alternative": "rajma_chawal", "reason": "More protein and fiber from kidney beans for sustained energy."},
+    {"alternative": "plain_steamed_rice", "reason": "Avoids excess frying oil and sodium."}
+  ],
+  "ice_cream": [
+    {"alternative": "curd_rice", "reason": "Probiotic-rich and much lower in added sugars."},
+    {"alternative": "kheer", "reason": "Lower fat and calorie density per serving when lightly sweetened."}
+  ],
+  "pancakes": [
+    {"alternative": "idli", "reason": "Fermented, steamed, and dramatically lower in fat and sugar."},
+    {"alternative": "besan_chilla", "reason": "Savory chickpea-flour crepe with higher protein and fiber."}
+  ],
+  "waffles": [
+    {"alternative": "poha", "reason": "Lighter breakfast with lower fat and calorie density."},
+    {"alternative": "moong_dal_chilla", "reason": "High plant protein and fiber without added sugar."}
+  ],
+  "donuts": [
+    {"alternative": "dhokla", "reason": "Steamed savory snack with far less sugar and fat."},
+    {"alternative": "poha", "reason": "Wholesome, lower-calorie option without deep-frying."}
+  ],
+  "chocolate_cake": [
+    {"alternative": "apple_pie", "reason": "Lower calorie density per 100g with slightly more fruit content."},
+    {"alternative": "kheer", "reason": "Lower calorie density per 100g with less fat."}
+  ],
+  "cheesecake": [
+    {"alternative": "rasmalai", "reason": "Fewer calories and lower fat per 100g while satisfying sweet cravings."},
+    {"alternative": "kheer", "reason": "Much lower fat and calorie density."}
+  ],
+  "grilled_cheese_sandwich": [
+    {"alternative": "omelette", "reason": "Comparable protein with less than half the calories and carbs."},
+    {"alternative": "masala_dosa", "reason": "Lower fat and calorie density per 100g."}
+  ],
+  "hot_dog": [
+    {"alternative": "tandoori_chicken", "reason": "Leaner protein without processed meat and excess sodium/fat."},
+    {"alternative": "shawarma_chicken", "reason": "Higher protein and less processed fat."}
+  ],
+  "nachos": [
+    {"alternative": "dhokla", "reason": "Steamed and much lower in fat and calories."},
+    {"alternative": "sprouts_salad", "reason": "High fiber and plant protein with minimal fat."}
+  ],
+  "butter_chicken": [
+    {"alternative": "tandoori_chicken", "reason": "Char-grilled lean protein without heavy cream and butter."},
+    {"alternative": "dal_tadka", "reason": "Lower calories and higher dietary fiber."},
+    {"alternative": "rogan_josh", "reason": "Less cream-heavy gravy with higher protein per 100g."}
+  ],
+  "chole_bhature": [
+    {"alternative": "chana_masala", "reason": "Same spiced chickpeas without the deep-fried bhatura."},
+    {"alternative": "rajma_chawal", "reason": "Steamed rice instead of deep-fried bhatura cuts fat and calories sharply."}
+  ],
+  "samosa": [
+    {"alternative": "dhokla", "reason": "Steamed chickpea-flour snack with ~40% fewer calories per 100g."},
+    {"alternative": "idli", "reason": "Very low fat and light on digestion."}
+  ],
+  "vada_pav": [
+    {"alternative": "poha", "reason": "Less than half the calories and fat per 100g."},
+    {"alternative": "dhokla", "reason": "Steamed, lighter, and lower in refined carbs and oil."}
+  ],
+  "naan": [
+    {"alternative": "roti", "reason": "Whole wheat with 4x the fiber and half the fat of buttered naan."},
+    {"alternative": "appam", "reason": "Lighter fermented rice flatbread with lower calories."}
+  ],
+  "aloo_paratha": [
+    {"alternative": "roti", "reason": "Less oil per serving and higher fiber."},
+    {"alternative": "besan_chilla", "reason": "Higher protein and lower refined carbohydrate load."}
+  ],
+  "pav_bhaji": [
+    {"alternative": "aloo_gobi", "reason": "Vegetable-forward dish without butter-toasted refined pav."},
+    {"alternative": "khichdi", "reason": "Balanced carbs and protein with less added butter."}
+  ],
+  "gulab_jamun": [
+    {"alternative": "kheer", "reason": "More than 60% lower calorie density per 100g."},
+    {"alternative": "rasmalai", "reason": "Lower sugar and calorie density per 100g with more protein."}
+  ],
+  "jalebi": [
+    {"alternative": "kheer", "reason": "Much lower sugar and calorie density per 100g."},
+    {"alternative": "rasmalai", "reason": "Higher protein and lower calorie density."}
+  ],
+  "chicken_biryani": [
+    {"alternative": "tandoori_chicken", "reason": "Much higher protein-to-calorie ratio with minimal carbs."},
+    {"alternative": "fish_curry", "reason": "Lower calorie density and rich in lean protein."}
+  ],
+  "veg_biryani": [
+    {"alternative": "khichdi", "reason": "Lower calories and higher protein-to-carb balance."},
+    {"alternative": "curd_rice", "reason": "Lighter on oil and spices with probiotic benefits."}
+  ],
+  "paneer_butter_masala": [
+    {"alternative": "palak_paneer", "reason": "Spinach base cuts calories and fat while adding iron and fiber."},
+    {"alternative": "dal_tadka", "reason": "Significantly lower fat and calories with high fiber."}
+  ],
+  "shahi_paneer": [
+    {"alternative": "palak_paneer", "reason": "Lower calorie and fat density without cashew-cream gravy."},
+    {"alternative": "chana_masala", "reason": "High fiber and plant protein with minimal fat."}
+  ],
+  "dal_makhani": [
+    {"alternative": "dal_tadka", "reason": "Less cream and butter while keeping high lentil protein and fiber."}
+  ],
+  "medu_vada": [
+    {"alternative": "idli", "reason": "Steamed instead of deep-fried, cutting fat by over 90%."}
+  ],
+  "pani_puri": [
+    {"alternative": "sprouts_salad", "reason": "Fresh, high-protein, high-fiber snack without fried puris."}
+  ],
+  "chilli_paneer": [
+    {"alternative": "paneer_tikka", "reason": "Grilled rather than battered and sauced, with higher protein."}
+  ],
+  "quesadilla": [
+    {"alternative": "burrito_bowl", "reason": "More fiber and fewer refined carbs and cheese fat."}
+  ],
+  "macaroni_and_cheese": [
+    {"alternative": "pasta", "reason": "Lower saturated fat when prepared without heavy cheese sauce."},
+    {"alternative": "dal_tadka", "reason": "Higher fiber and plant protein with fewer calories."}
+  ]
+}

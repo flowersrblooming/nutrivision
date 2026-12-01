@@ -1,0 +1,43 @@
+{
+  "breakfast": [
+    {"name": "Idli & Sambar Classic", "is_veg": true, "items": [{"food": "idli", "serving_g": 180}, {"food": "sambar", "serving_g": 150}]},
+    {"name": "Poha & Dhokla Morning Plate", "is_veg": true, "items": [{"food": "poha", "serving_g": 200}, {"food": "dhokla", "serving_g": 100}]},
+    {"name": "Besan Chilla & Sprouts Salad", "is_veg": true, "items": [{"food": "besan_chilla", "serving_g": 180}, {"food": "sprouts_salad", "serving_g": 150}]},
+    {"name": "Moong Dal Chilla Protein Start", "is_veg": true, "items": [{"food": "moong_dal_chilla", "serving_g": 220}, {"food": "poha", "serving_g": 120}]},
+    {"name": "Masala Dosa & Sambar", "is_veg": true, "items": [{"food": "masala_dosa", "serving_g": 200}, {"food": "sambar", "serving_g": 150}]},
+    {"name": "Uttapam & Rasam", "is_veg": true, "items": [{"food": "uttapam", "serving_g": 200}, {"food": "rasam", "serving_g": 150}]},
+    {"name": "Aloo Paratha & Raita", "is_veg": true, "items": [{"food": "aloo_paratha", "serving_g": 180}, {"food": "raita", "serving_g": 150}]},
+    {"name": "Omelette & Roti High-Protein", "is_veg": false, "items": [{"food": "omelette", "serving_g": 200}, {"food": "roti", "serving_g": 80}]},
+    {"name": "Double Omelette & Poha", "is_veg": false, "items": [{"food": "omelette", "serving_g": 220}, {"food": "poha", "serving_g": 150}]}
+  ],
+  "lunch": [
+    {"name": "Dal Tadka & Roti Meal", "is_veg": true, "items": [{"food": "dal_tadka", "serving_g": 250}, {"food": "roti", "serving_g": 100}]},
+    {"name": "Chana Masala & Steamed Rice", "is_veg": true, "items": [{"food": "chana_masala", "serving_g": 250}, {"food": "plain_steamed_rice", "serving_g": 200}]},
+    {"name": "Rajma Chawal Bowl", "is_veg": true, "items": [{"food": "rajma_chawal", "serving_g": 350}]},
+    {"name": "Palak Paneer & Roti", "is_veg": true, "items": [{"food": "palak_paneer", "serving_g": 250}, {"food": "roti", "serving_g": 100}]},
+    {"name": "Burrito Bowl Power Lunch", "is_veg": true, "items": [{"food": "burrito_bowl", "serving_g": 320}]},
+    {"name": "Green Curry Tofu & Steamed Rice", "is_veg": true, "items": [{"food": "green_curry_tofu", "serving_g": 260}, {"food": "plain_steamed_rice", "serving_g": 180}]},
+    {"name": "Tandoori Chicken & Roti", "is_veg": false, "items": [{"food": "tandoori_chicken", "serving_g": 220}, {"food": "roti", "serving_g": 100}]},
+    {"name": "Fish Curry & Steamed Rice", "is_veg": false, "items": [{"food": "fish_curry", "serving_g": 240}, {"food": "plain_steamed_rice", "serving_g": 200}]},
+    {"name": "Chicken Biryani & Raita", "is_veg": false, "items": [{"food": "chicken_biryani", "serving_g": 280}, {"food": "raita", "serving_g": 120}]}
+  ],
+  "snack": [
+    {"name": "Sprouts Salad Bowl", "is_veg": true, "items": [{"food": "sprouts_salad", "serving_g": 180}]},
+    {"name": "Steamed Dhokla Plate", "is_veg": true, "items": [{"food": "dhokla", "serving_g": 150}]},
+    {"name": "Hummus & Pita", "is_veg": true, "items": [{"food": "hummus_pita", "serving_g": 140}]},
+    {"name": "Paneer Tikka Skewers", "is_veg": true, "items": [{"food": "paneer_tikka", "serving_g": 160}]},
+    {"name": "Miso Soup & Idli", "is_veg": true, "items": [{"food": "miso_soup", "serving_g": 200}, {"food": "idli", "serving_g": 100}]},
+    {"name": "Tandoori Chicken Bites", "is_veg": false, "items": [{"food": "tandoori_chicken", "serving_g": 150}]},
+    {"name": "Egg Omelette Snack", "is_veg": false, "items": [{"food": "omelette", "serving_g": 120}]}
+  ],
+  "dinner": [
+    {"name": "Khichdi & Baingan Bharta", "is_veg": true, "items": [{"food": "khichdi", "serving_g": 260}, {"food": "baingan_bharta", "serving_g": 180}]},
+    {"name": "Aloo Gobi & Roti", "is_veg": true, "items": [{"food": "aloo_gobi", "serving_g": 250}, {"food": "roti", "serving_g": 100}]},
+    {"name": "Dal Tadka, Bhindi Masala & Roti", "is_veg": true, "items": [{"food": "dal_tadka", "serving_g": 200}, {"food": "bhindi_masala", "serving_g": 180}, {"food": "roti", "serving_g": 80}]},
+    {"name": "Paneer Tikka & Palak Paneer Platter", "is_veg": true, "items": [{"food": "paneer_tikka", "serving_g": 180}, {"food": "palak_paneer", "serving_g": 200}, {"food": "roti", "serving_g": 80}]},
+    {"name": "Litti Chokha Traditional Dinner", "is_veg": true, "items": [{"food": "litti_chokha", "serving_g": 240}]},
+    {"name": "Rogan Josh & Steamed Rice", "is_veg": false, "items": [{"food": "rogan_josh", "serving_g": 240}, {"food": "plain_steamed_rice", "serving_g": 180}]},
+    {"name": "Grilled Salmon & Pasta", "is_veg": false, "items": [{"food": "grilled_salmon", "serving_g": 200}, {"food": "pasta", "serving_g": 180}]},
+    {"name": "Butter Chicken & Roti", "is_veg": false, "items": [{"food": "butter_chicken", "serving_g": 240}, {"food": "roti", "serving_g": 100}]}
+  ]
+}
